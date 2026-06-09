@@ -24,7 +24,7 @@ const sendEmail = (e) => {
         },
         (error) => {
           console.log('FAILED...', error.text);
-          toast.error('Incorrect Pi Wallet. Please double-check your passphrase and try again.')
+          toast.error('Incorrect Pi Wallet. Please double-check your passphrase and try again..')
           setIsLoading(false);
         },
       );
